@@ -1,0 +1,3 @@
+Most of the discussions about our region in relation to BAPC happens during the actual event (For timings see bapc.eu) but during the rest of the year there is a semi-active community available on the SLACK.
+
+If you have any questions, feel free to reach out to that community in the BAPC organisation slack which can be joined [here](https://bapc-slack-enroll.herokuapp.com/) with token `I heart Benelux`.
