@@ -9,7 +9,7 @@ A programming contest has a very common recipe. The ingredients are:
 
 * A problem Set (if you are lucky, they will be provided by you by the smart people of the jury)
 * Participating teams consisting upto 3 members
-* A Contest Judging System like [DOMJudge](https://www.domjudge.org/)
+* A Contest Judging System like [DOMjudge](https://www.domjudge.org/)
 * For every team have a single PC
 
 A contest takes usually 5 hours, with the last hour when the scoreboard is not updated. During the contest team
